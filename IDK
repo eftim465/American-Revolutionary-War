@@ -1,0 +1,168 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The American Revolutionary War</title>
+    <link rel="stylesheet" href="iforgor.css">
+</head>
+<body>
+
+    <header>
+        <h1>The American Revolutionary War</h1>
+        <p>A simple introduction for beginners</p>
+    </header>
+    <main>
+
+        <section>
+            <h2>What Was the Revolutionary War?</h2>
+            <p>
+                The American Revolutionary War (1775–1783) was a war between Great Britain and
+                the thirteen American colonies. The colonies fought to become independent and
+                form their own country, the United States of America.
+            </p>
+        </section>
+
+        <section>
+            <h2>Why Did It Happen?</h2>
+            <p>
+                The war started because many colonists were unhappy with British rule.
+                They were forced to pay taxes but had no representation in the British Parliament.
+                This led to the idea of "no taxation without representation."
+            </p>
+        </section>
+
+        <section>
+            <h2>Important Events</h2>
+            <ul>
+                <li>1775: Battles of Lexington and Concord begin the war</li>
+                <li>1776: The Declaration of Independence is signed</li>
+                <li>1781: British surrender at Yorktown</li>
+                <li>1783: The war officially ends with the Treaty of Paris</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Important People</h2>
+            <ul>
+                <li>George Washington – Commander of the Continental Army</li>
+                <li>Thomas Jefferson – Wrote the Declaration of Independence</li>
+                <li>King George III – King of Great Britain during the war</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Outcome</h2>
+            <p>
+                The colonies won the war and became independent. The United States of America
+                was officially formed as a new nation.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Simple educational page about the American Revolutionary War</p>
+    </footer>
+    <script src="java.js"></script>
+</body>
+</html>
+
+
+CSS
+
+
+
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #2b3a67;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Main content area */
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+}
+
+/* Sections */
+section {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Headings */
+h1 {
+    margin: 0;
+}
+
+h2 {
+    color: #2b3a67;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #2b3a67;
+    color: white;
+    margin-top: 20px;
+}
+
+
+
+JS
+
+
+// Welcome message
+window.addEventListener("load", function () {
+    alert("Welcome! Learn about the American Revolutionary War.");
+});
+
+// Change the color of section headings when clicked
+const headings = document.querySelectorAll("h2");
+
+headings.forEach(function (heading) {
+    heading.addEventListener("click", function () {
+        if (heading.style.color === "darkred") {
+            heading.style.color = "#2b3a67";
+        } else {
+            heading.style.color = "darkred";
+        }
+    });
+});
+
+// Show today's date in the footer
+const footer = document.querySelector("footer p");
+const today = new Date();
+
+footer.innerHTML += "<br>Today's date: " + today.toDateString();
+
+document.body.style.opacity = "0";
+document.body.style.transition = "opacity 1s";
+
+window.onload = function () {
+    document.body.style.opacity = "1";
+};
+
+
+
